@@ -1,0 +1,52 @@
+/* Page background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+    color: #fff;
+}
+
+/* Center alignment */
+center {
+    display: flex;
+    justify-content: center;
+}
+
+/* Main heading area */
+h1 {
+    font-size: 26px;
+    margin-top: 50px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Horizontal navigation container */
+.navbar {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;           /* spacing between links */
+}
+
+/* Link buttons */
+.navbar a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 18px;
+    color: #004e92;
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Hover effect */
+.navbar a:hover {
+    background: #004e92;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+}
